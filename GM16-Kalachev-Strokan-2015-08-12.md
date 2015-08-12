@@ -51,7 +51,7 @@ Examples of the topics we are going to consider:
 
 We would like to create a methodology which will help to mitigate the risks of cultural difference. 
 
-**5.	Proposal on who potential buyers of your project could be in general; **
+**5.	Proposal on who potential buyers of your project could be in general;**
 
 The owners of foreign companies, top or middle layer management in corporations… entering new markets in direction of Slavic countries.
 Investors who like to increase efficiency through improvements in collaboration.

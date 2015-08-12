@@ -2,7 +2,7 @@
 
 **1.	Title:**
 
-Business with Slavs: How to cope with Cultural and Mental risks. (Russia, Ukraine and Belarus) is it possible to play win-win game with slavs ?
+Efficiency analysis of governmental support of new business entering Russian market using experience of small and medium size companies. Investor view.
 
 **2.	Main goal of your project**
 

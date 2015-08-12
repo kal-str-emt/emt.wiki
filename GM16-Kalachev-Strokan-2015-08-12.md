@@ -1,18 +1,22 @@
 **EMT Problem Definition:**
 **1.	Title:**
+
 Business with Slavs: How to cope with Cultural and Mental risks. (Russia, Ukraine and Belarus) is it possible to play win-win game with slavs ?
 
 **2.	Main goal of your project**
+
 We are going to elaborate the report which will be the guide for foreign investor having intention to invest into Russia, Ukraine and Belarus. Only Slavs as ethno-linguistic group will be considered. 
 WE are going to identify  the reasons of  low and unstable flow of investment to the countries, to understand  the nature of investors anxiety  and how handle the risks of local environment and mentality  to come over the problems investment climate.
 We are going to aggregate existing experience, recommendations and develop a framework which will help to minimize risks connected with mentality of the group.
 
 **3.	Brief description of the problem along with the explanation why the topic in question is interesting for you and how you are planning to handle the problem**
+
 **What:**
 Nowadays Globalization came. Business is getting more and more international. For a lot of companies it is hard to be competitive with global players like Amazon, AliExpress… and they are looking for new markets where taking in account regional specific will be beneficial for them.
 From another point of view still there are a lot of markets which are not covered by big global players, for example service industry, construction and a lot of other industries mostly requiring local presence. At these areas some cross-country players are willing to enter Russian market. Looking at the experience of the different companies we see both successful and not examples of business.
 We think that human relations play a huge role in actual business. To minimize these risks investor should be aware on cultural differences, mental, social and religious diversity. These topics cannot be ignored. 
 In our work we are not going to make a comparison between Slavs and others because every ethno-linguistic group or even country population has its own specific. We would like to build a generic tool applicable for most EU/US investors. We will not be able to give a full guidance for Eastern investors due to the huge cultural difference, but for sure this material will be interesting for them as well.
+
 **Why:**
 Why FDI are needed for:
 -	Investors of medium and small enterprises (we have excluded global companies
@@ -20,6 +24,7 @@ Why FDI are needed for:
 -	Host-country government
 -	Host business
 In our professional life we are connected with international cooperation and have collected some experience in this area. Our interest is to summarize our experience, to collect other experiences and try to understand how others are coping with considered topics. The results of our thesis could be applicable to our current business.
+
 **How:**
 We are going to collect information from leading consulting companies, interview the investors who are working on the market, interview their local partners. By collecting all the information we are going to build up a “portrait” of Slavs in terms of having a business with governmental officials and local business , provide a view how different companies minimizes their risks and suggest a set of solutions how to minimize the risks related to mentality.
 Finally, we will deliver a framework which will give an answer which activities investor should take care about when entering the market.
@@ -40,9 +45,11 @@ Examples of the topics we are going to consider:
 
 **4.	Expected end results your project;**
 We would like to create a methodology which will help to mitigate the risks of cultural difference. 
+
 **5.	Proposal on who potential buyers of your project could be in general; **
 The owners of foreign companies, top or middle layer management in corporations… entering new markets in direction of Slavic countries.
 Investors who like to increase efficiency through improvements in collaboration.
+
 **6.	The structure of your paper as you see it at the moment;** 
 1.	Executive summary
 2.	Introduction. Problem Definition. Relevance of the topic.
@@ -71,6 +78,7 @@ We are going to use two types of research:
 -	Desk Research: Investigation of already collected best practices, literature on mental and cultural aspects of Slavs ethno-linguistic group, proposals how to mitigate the risks.
 -	Field research: Collect experience of different companies; analyze their recommendations and lessons learned.
 Field research will be done using interviewing approach. We are going to prepare questionnaire for interviewing the managers of the different foreign companies working with Russia. We will consider companies working with Russia, Ukraine and Belarus.
+
 **8.	Timetable that shows when you plan to work out certain parts of your EMT.**
 Start Date	End Date	Activity	Results
 15.06.2015	31.08.2015	Review of the literature, Define Research methodology	Create chapters: 2-4
